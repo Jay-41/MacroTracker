@@ -1,0 +1,86 @@
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+.amount {
+  font-size: 13px;
+  color: var(--accent-cyan);
+  font-weight: 600;
+}
+
+.track {
+  height: 8px;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: var(--accent-cyan);
+  border-radius: var(--radius-full);
+  transition: width 0.5s ease;
+}
+
+.glasses {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.glass {
+  background: var(--bg-elevated);
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 16px;
+  opacity: 0.3;
+  transition: opacity var(--transition), transform var(--transition);
+}
+.glass:hover { opacity: 0.6; }
+.glass.filled { opacity: 1; }
+
+.btns {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  flex: 1;
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  border-radius: var(--radius);
+  padding: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.btn:hover { color: var(--text-primary); }
+
+.btnPrimary {
+  flex: 1;
+  background: var(--accent-cyan-dim);
+  color: var(--accent-cyan);
+  border-radius: var(--radius);
+  padding: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.btnPrimary:hover { background: rgba(88,166,255,0.25); }

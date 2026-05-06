@@ -1,0 +1,135 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+.dateHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.greeting {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.date {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Top section — ring + macros */
+.topRow {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 24px;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+
+.ringWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.ringLabel {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-align: center;
+}
+
+.macros {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Meal breakdown */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.meals {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.mealCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color var(--transition);
+}
+.mealCard:hover { border-color: var(--border-focus); }
+
+.mealHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mealName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: capitalize;
+  color: var(--text-primary);
+}
+
+.mealCals {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent-green);
+}
+
+.mealCalsLabel {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.mealItems {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mealItem {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mealEmpty {
+  font-size: 12px;
+  color: var(--bg-elevated);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .topRow { grid-template-columns: 1fr; justify-items: center; }
+  .greeting { font-size: 22px; }
+}
